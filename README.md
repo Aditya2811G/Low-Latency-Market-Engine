@@ -53,7 +53,7 @@ measured in separate passes. Median of 5 runs:
 |---:|---:|---:|---:|
 | 47.6 M events/s | 37 ns | 94 ns | 177 ns |
 
-12th Gen Intel Core i5-1235U laptop, GCC 6.3.0, `-O3 -std=c++14`. Latencies include about 16 ns of timer cost.
+Built with `-O3`. Latencies include about 16 ns of timer cost. Results vary by machine.
 
 ## Limitations
 
